@@ -1,11 +1,11 @@
-> !! Note: guidelines are being updated to reflect new Carbon X criteria 
-
-For anyone interested in contributing to the Carbon Design System website, we follow a set of standardized guidelines to ensure consistency across the site. 
+For anyone interested in contributing to the Carbon Design System website, we follow a set of guidelines to ensure consistency across site content.
 
 1. Read these production guidelines for best practices. 
-2. Look over our [markdown cheatsheet](https://github.com/carbon-design-system/carbon-website/wiki/Markdown-cheatsheet) for how to properly style content. 
-2. Create your content, images, etc. 
-3. Submit a PR to the `carbon-website`. Checkout our [how-to guide](https://github.com/carbon-design-system/carbon-website/wiki/Updating-content-on-carbondesignsystem.com) for help.
+2. Look over our [markdown cheatsheet](https://gatsby-theme-carbon.now.sh/components/markdown/) for how to properly style content. 
+2. Create your content, images, etc.
+3. Submit a PR to the `carbon-website`. Check out our [how-to guide](https://github.com/carbon-design-system/carbon-website/wiki/Updating-content-on-carbondesignsystem.com) for help.
+
+For Pattern contributions, you can use our Markdown template for guidance when documenting your pattern.
 
 ### Index
 * [Writing content](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines/#writing-content)
