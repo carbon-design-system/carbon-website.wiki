@@ -174,7 +174,6 @@ This will bring you to your personal fork of the repo.
 ## Step 3: Install all the necessary dependencies and run the website locally
 
 1. Make sure you're in the `carbon-website` folder in your terminal, and run the command `yarn`. This will install all the necessary dependencies that the website need to run properly. This might take a while.
-- Build the website addons package. `cd packages/addons-website` and `yarn build`
 - If that was successful, you should be able to run the website locally now by going back to the root folder `cd ../../` and running the command `yarn dev`.
 - Go to the URL `http://localhost:8000` in your browser to see the website. To stop the server in the terminal, you can press `CTRL + C`.
 - You will also need to set the remote URL for your local repo, so GitHub knows that you want to connect to the original website repo. In your terminal type the following:
