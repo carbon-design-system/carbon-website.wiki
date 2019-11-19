@@ -53,8 +53,8 @@ _Tip: to open a new tab, you can use `CMD`+`T`_
 In this new tab, you should be able to run the following command from `nvm`:
 
 ```bash
-nvm install v8
-nvm alias default v8
+nvm install v10
+nvm alias default v10
 ```
 
 This will install Node.js v8.x and alias is as your default Node.js version.
