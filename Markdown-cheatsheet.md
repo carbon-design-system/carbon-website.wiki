@@ -62,7 +62,7 @@ This generates a fixed image for spec style tab images
 
 </div>
 ```
-
+<!--
 Use this syntax for grouped images (2 in a row or 3 in a row):
 
 	**
@@ -82,6 +82,7 @@ Use this syntax for overlay images:
 	_
 	![image alt text](images/name.png)
 	_
+-->
 
 ### Caption
 This generates a caption:
