@@ -78,7 +78,7 @@ To find out how to install Yarn, head to [this section]().
 If you're using homebrew, you can install Yarn by running:
 
 ```bash
-brew install yarn --without-node
+brew install yarn
 ```
 
 
