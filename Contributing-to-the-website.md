@@ -62,7 +62,7 @@ You can accomplish this part purely through VS Code or use the GitHub Desktop ap
 2. Open a terminal in VS Code with **CTRL+`** or use the browser navigation at the top: **Terminal > New Terminal**.
 3. Select **File > Open Folder**, and select the carbon-website folder.
 4. With the NVM Package Manager installed, type `nvm use` to begin using the correct version of Node, the stack that powers the Carbon website.
-5. To get the latest changes to the Carbon site type `git pull upstream main`.
+5. To get the latest changes to the Carbon site type `git pull upstream main`. Another way to do this is to go to your forked version of the website in GitHub in the browser and sync your fork to have all the current updates.
 6. To download the correct dependencies, type `yarn`.
 7. Make a new branch (this is where your new content will live) by typing git checkout `-b yourbranchname`. We suggest you name your branch after your GitHub issue.
 8. To start the development environment and begin making your changes, type `yarn dev`.
