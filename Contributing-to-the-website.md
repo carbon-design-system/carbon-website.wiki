@@ -123,13 +123,8 @@ You can accomplish this part purely through VS Code or use the GitHub Desktop ap
 4. Then follow the same steps as in the GitHub Desktop path
 * Note: VSCode notes: Control + C will get you out of the local build Command + S to save
 
-## Easy way
 
-* https://ibm.box.com/shared/static/r3cgm3ncsb16yy6wfg63wzvoj78bn4pr.mp4
-* https://ibm.webex.com/ibm/ldr.php?RCID=42474a313a5d26e4608eb9262d074d0e
-* pw: nJaUdN72
-
-## Harder way
+## Alternative way
 1. Pull the main branch from the upstream remote:
 - In a terminal, type `git pull upstream main`
 2. Make a new branch (this is where your new content will live) by typing `git checkout -b`
